@@ -21,6 +21,8 @@ const result = useMemo(()=>{
   return increaseNumber(number)
 },[number])
 
+
+
   return (
     <>
         <h1>Count:{count}</h1>
